@@ -673,7 +673,7 @@ async def tutup_bulan(update: Update, context: ContextTypes.DEFAULT_TYPE):
 def main():
     app = ApplicationBuilder().token(BOT_TOKEN).build()
 
-    app.add_handler(CommandHandler("start",       start))
+    app.add_handler(CommandHandler("startovertime", start))
     app.add_handler(CommandHandler("ot",          tambah_ot))
     app.add_handler(CommandHandler("ambilot",     ambil_ot))
     app.add_handler(CommandHandler("saldo",       saldo))
