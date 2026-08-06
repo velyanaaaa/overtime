@@ -1,0 +1,4 @@
+overtime_data.json
+*.pdf
+__pycache__/
+.env
